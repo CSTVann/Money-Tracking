@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<font-family xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Regular Font -->
+    <font android:fontStyle="normal" android:fontWeight="400" android:font="@font/abhayalibre_regular" />
+
+    <!-- Medium Font -->
+    <font android:fontStyle="normal" android:fontWeight="500" android:font="@font/abhayalibre_medium" />
+
+    <!-- Semibold Font -->
+    <font android:fontStyle="normal" android:fontWeight="600" android:font="@font/abhayalibre_semibold" />
+
+    <!-- Bold Font -->
+    <font android:fontStyle="normal" android:fontWeight="700" android:font="@font/abhayalibre_bold" />
+
+    <!-- Extrabold Font -->
+    <font android:fontStyle="normal" android:fontWeight="800" android:font="@font/abhayalibre_extrabold" />
+</font-family>

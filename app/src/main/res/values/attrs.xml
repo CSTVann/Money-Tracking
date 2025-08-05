@@ -1,0 +1,11 @@
+<!-- res/values/attrs.xml -->
+<resources>
+    <declare-styleable name="CustomTheme">
+        <attr name="colorBackground" format="color" />
+        <attr name="colorScrim" format="color" />
+        <attr name="colorInverseSurface" format="color" />
+        <attr name="colorInverseOnSurface" format="color" />
+        <attr name="colorInversePrimary" format="color" />
+        <attr name="colorLogo" format="color"/>
+    </declare-styleable>
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/item_transaction_rectangle"
+    android:foreground="@drawable/foreground_ripple"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Emoji Icon -->
+    <TextView
+        android:id="@+id/categoryIcon"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="@string/emoji"
+        android:textSize="22sp"
+        android:textAlignment="center"
+        android:textColor="@color/md_theme_onPrimary"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/circle_background"
+        android:fontFamily="@font/monochrome_emoji_font"
+        />
+
+    <!-- Text Details -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Category/Title -->
+        <TextView
+            android:id="@+id/transactionCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:letterSpacing="0.01"
+            android:lineSpacingExtra="3sp"
+            android:text="@string/category"
+            android:textColor="@color/md_theme_onSecondaryContainer"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:translationY="-1.38sp" />
+
+        <!-- Date -->
+        <TextView
+            android:id="@+id/transactionDate"
+            android:layout_marginTop="3dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="bottom"
+            android:letterSpacing="0.02"
+            android:lineSpacingExtra="2sp"
+            android:text="@string/date"
+            android:textColor="@color/md_theme_onSecondaryContainer"
+            android:textSize="18sp"
+            android:translationY="-1.15sp" />
+    </LinearLayout>
+
+    <!-- Amount -->
+    <TextView
+        android:id="@+id/transactionAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/amount"
+        android:textSize="22sp"
+        android:letterSpacing="0.01"
+        android:textStyle="bold"
+        android:textColor="@color/md_theme_onSecondaryContainer"
+        android:lineSpacingExtra="3sp"
+        android:translationY="-1.38sp"
+        android:gravity="top" />
+</LinearLayout>

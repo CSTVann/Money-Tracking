@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Goldie</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home">Home</string>
+    <string name="balance">Balance</string>
+
+    <string name="expense">Expense</string>
+    <string name="income">Income</string>
+
+    <string name="balance_amount">%.2f</string>
+    <string name="income_amount">%.2f</string>
+    <string name="expense_amount">%.2f</string>
+
+    <string name="recent_tran_subtitle">Recent Transactions</string>
+    <string name="category">Clothes</string>
+    <string name="date">Tuesday, 30 Dec 2024</string>
+    <string name="amount">-$9.99</string>
+    <string name="emoji">👕</string>
+    <string name="transactions">Transactions</string>
+    <string name="categories_title">Categories</string>
+    <string name="new_category">New Category</string>
+    <string name="categoryName">Clothes</string>
+    <string name="settings">Settings</string>
+    <string name="save_button">Save</string>
+    <string name="save_and_add_more_button"><![CDATA[Save & Add More]]></string>
+    <string name="cancel_button">Cancel</string>
+    <string name="delete_button">Delete</string>
+    <string name="edit_button">Edit</string>
+    <string name="close_button">Close</string>
+    <string name="forget_password">Forget Password?</string>
+
+    <string-array name="sort_options">
+        <item>Date (Latest)</item>
+        <item>Date (Oldest)</item>
+        <item>Amount (Highest)</item>
+        <item>Amount (Lowest)</item>
+        <item>Category (A-Z)</item>
+        <item>Category (Z-A)</item>
+        <item>Reset</item>
+    </string-array>
+</resources>

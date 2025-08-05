@@ -1,0 +1,258 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/md_theme_background">
+
+    <!--Balance!-->
+    <TextView
+        android:id="@+id/home"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:fontFeatureSettings="pnum, lnum"
+        android:gravity="center_vertical"
+        android:lineSpacingExtra="-27sp"
+        android:text="@string/home"
+        android:textAppearance="@style/title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/balance_rectangle"
+        android:layout_width="match_parent"
+        android:layout_height="136dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/balance_rectangle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/home" >
+
+
+        <TextView
+            android:id="@+id/balance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFeatureSettings="pnum, lnum"
+            android:letterSpacing="0.01"
+            android:lineSpacingExtra="-4sp"
+            android:text="@string/balance"
+            android:textColor="@color/md_theme_onSecondaryContainer"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/balance_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFeatureSettings="pnum, lnum"
+            android:letterSpacing="0.01"
+            android:lineSpacingExtra="-39sp"
+            android:text="@string/balance_amount"
+            android:textColor="@color/md_theme_onSecondaryContainer"
+            android:textSize="50sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!--End Expense and Income!-->
+
+    <!--Recent Transactions!-->
+    <LinearLayout
+        android:id="@+id/expense_and_income_container"
+        android:layout_width="match_parent"
+        android:layout_height="102dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/balance_rectangle">
+
+        <LinearLayout
+            android:id="@+id/expense_rectangle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="15dp"
+            android:layout_weight="1"
+            android:background="@drawable/expense_income_rectangle"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/expense"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFeatureSettings="pnum, lnum"
+                android:letterSpacing="0.01"
+                android:lineSpacingExtra="2sp"
+                android:text="@string/expense"
+                android:textColor="@color/md_theme_onSecondaryContainer"
+                android:textSize="15sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/expense_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFeatureSettings="pnum, lnum"
+                android:letterSpacing="0.01"
+                android:lineSpacingExtra="-21sp"
+                android:text="@string/expense_amount"
+                android:textColor="@color/md_theme_onSecondaryContainer"
+                android:textSize="35sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/income_rectangle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/expense_income_rectangle"
+            android:gravity="center"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toEndOf="@+id/expense_rectangle"
+            app:layout_constraintTop_toBottomOf="@+id/balance_rectangle">
+
+            <TextView
+                android:id="@+id/income"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFeatureSettings="pnum, lnum"
+                android:letterSpacing="0.01"
+                android:lineSpacingExtra="2sp"
+                android:text="@string/income"
+                android:textColor="@color/md_theme_onSecondaryContainer"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/income_amount"
+                app:layout_constraintEnd_toEndOf="@+id/income_rectangle"
+                app:layout_constraintHorizontal_bias="0.503"
+                app:layout_constraintStart_toStartOf="@+id/income_rectangle"
+                app:layout_constraintTop_toTopOf="@+id/income_rectangle" />
+
+            <TextView
+                android:id="@+id/income_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFeatureSettings="pnum, lnum"
+                android:gravity="center_horizontal|center_vertical"
+                android:letterSpacing="0.01"
+                android:lineSpacingExtra="-21sp"
+                android:text="@string/income_amount"
+                android:textColor="@color/md_theme_onSecondaryContainer"
+                android:textSize="35sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/recent_tran"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="15dp"
+        android:fontFeatureSettings="pnum, lnum"
+        android:gravity="center_vertical"
+        android:lineSpacingExtra="-4sp"
+        android:text="@string/recent_tran_subtitle"
+        android:textAppearance="@style/sub_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/expense_and_income_container" />
+
+
+    <!--End Recent Transactions!-->
+
+    <!--RecyclerView for Recent Transactions!-->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/transactionRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="15dp"
+        android:scrollbars="vertical"
+        app:layout_constraintBottom_toTopOf="@+id/expense_and_income_button_container"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/recent_tran"
+        app:layout_constraintVertical_bias="0.0" />
+    <!--End RecyclerView for Recent Transactions!-->
+
+    <!-- Expense and Income Buttons -->
+    <LinearLayout
+        android:id="@+id/expense_and_income_button_container"
+        android:layout_width="match_parent"
+        android:layout_height="43dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        >
+        <LinearLayout
+            android:id="@+id/expense_button"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/short_primary_button"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="8dp"
+                android:src="@drawable/ic_plus"
+                app:tint="@color/md_theme_onPrimary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.04"
+                android:text="@string/expense"
+                android:textAppearance="@style/primary_button_text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/income_button"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/short_primary_button"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="8dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="8dp"
+                android:src="@drawable/ic_plus"
+                app:tint="@color/md_theme_onPrimary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.04"
+                android:text="@string/income"
+                android:textAppearance="@style/primary_button_text" />
+        </LinearLayout>
+    </LinearLayout>
+    <!--End Expense and Income buttons!-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
